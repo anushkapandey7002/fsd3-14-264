@@ -27,25 +27,21 @@
 //   </>
 //   );
 // }
-import { useState } from 'react';
 
-import MyButton from './components/MyButton.jsx';
-import MySecondButton from './components/MySecondButton.jsx';
-import Products from './components/Products.jsx';
+
+import { useState } from "react";
+import MyButton from "./components/MyButton";
+
+// import BookList from "./components/BookList";
 
 export default function App() {
-
-  const [counter, setCounter] = useState(10);
-
+  
   return (
     <>
-      {/* <h2>Counter: {counter}</h2>
-
-      <MyButton counter={counter} setCounter={setCounter} />
-      <div>   </div>
-
-      <MySecondButton counter={counter} setCounter={setCounter} /> */}
-      <Products
+      <MyButton/>
+      <MyButton/>
+      <MyButton/>
+      <MyButton/>
     </>
   );
 }
