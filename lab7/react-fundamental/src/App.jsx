@@ -3,14 +3,26 @@
 //COMPONENT: any js function returns html directly is called component, it can be called as html tag(tag must be closed) 
 //componet first character must be capital
 // 8 html ke andar js ko curly braces ka use karke call karte hai
-import BookList from "./components/BookList";
+// import BookList from "./components/BookList";
+import { useState } from "react";
+import MyButton from './components/myButton';
 
 export default function App(){
-  
+// let counter = 10;
+
+//  const [counter, setCounter] = useState(10);
+//   function handleClick(){
+//     //counter++;
+//     setCounter(counter + 1);
+//     console.log("Counter : ",counter);
+//   }
   return (
   <>
-    <h1>Hello React</h1>
-    <BookList />
+  
+   <MyButton />
+   <MyButton />
+   <MyButton />
+
   </>
   );
 }
