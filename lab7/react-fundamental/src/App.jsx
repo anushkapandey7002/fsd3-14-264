@@ -31,6 +31,7 @@ import { useState } from 'react';
 
 import MyButton from './components/MyButton.jsx';
 import MySecondButton from './components/MySecondButton.jsx';
+import Products from './components/Products.jsx';
 
 export default function App() {
 
@@ -38,12 +39,13 @@ export default function App() {
 
   return (
     <>
-      <h2>Counter: {counter}</h2>
+      {/* <h2>Counter: {counter}</h2>
 
       <MyButton counter={counter} setCounter={setCounter} />
       <div>   </div>
 
-      <MySecondButton counter={counter} setCounter={setCounter} />
+      <MySecondButton counter={counter} setCounter={setCounter} /> */}
+      <Products
     </>
   );
 }
