@@ -4,7 +4,7 @@ const Products = () => {
   const [products, setProducts] = useState([]);
   const loadProducts = async () => {
     try {
-      const res = await fetch("https://dummyjson.com/products");
+      const res = await fetch("https://dummjson.com/products");
       const data = await res.json();
       setProducts(data.products);
       console.log(data.products);
