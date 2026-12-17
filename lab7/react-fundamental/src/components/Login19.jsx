@@ -13,7 +13,7 @@ return (
     action={handleLogin} 
      className="w-full max-w-md bg-white p-8 rounded-2xl shadow-xl space-y-6">
       <h2 className="text-3xl font-bold text-center text-gray-800"> 
-        Login Form by REact19
+        Login Form by REACT19
         </h2>
 
       
